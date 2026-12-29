@@ -119,8 +119,7 @@ LearnMate AI aims to support accessible and quality education by helping student
 
 ## 👩‍💻 Developed By
 
-**Bhoomika Pawar**  
-BSc Computer Science – 6th Semester
+**Bhumika Pawar**  
 
 ---
 
